@@ -5,7 +5,7 @@ colorFrom: blue
 colorTo: purple
 sdk: gradio
 sdk_version: 4.19.2
-app_file: app_gradio.py
+app_file: app.py
 pinned: false
 license: mit
 ---
@@ -45,3 +45,4 @@ API 키를 secrets에 설정하면 자동으로 로드됩니다. 또는 앱 실�
 
 
 성공적인 배포를 기원합니다! 🚀
+
